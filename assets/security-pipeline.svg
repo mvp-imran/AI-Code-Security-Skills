@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="4-Stage Zero-Trust Defense Pipeline for AI-Generated Code">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090D1A"/>
+      <stop offset="100%" stop-color="#11182C"/>
+    </linearGradient>
+    <style>
+      .h { font: 700 20px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; fill: #F8FAFC; }
+      .t { font: 600 14px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; fill: #CBD5E1; }
+      .m { font: 700 12.5px ui-monospace, SFMono-Regular, Menlo, monospace; fill: #34D399; }
+      .pipe { stroke-dasharray: 8 7; animation: move 1.3s linear infinite; }
+      .glow { animation: breathe 3.4s ease-in-out infinite; }
+      @keyframes move { to { stroke-dashoffset: -30; } }
+      @keyframes breathe { 0%, 100% { stroke-opacity: 0.45; } 50% { stroke-opacity: 0.95; } }
+    </style>
+  </defs>
+
+  <rect width="1200" height="300" rx="18" fill="url(#bg)" stroke="#1E293B" stroke-width="1.5"/>
+  <text x="40" y="42" class="h">4-Layer Zero-Trust Pipeline for AI-Generated Code</text>
+
+  <!-- Stage 1 -->
+  <g transform="translate(40, 70)">
+    <rect width="235" height="190" rx="14" fill="#171024" stroke="#818CF8" stroke-width="1.5"/>
+    <text x="18" y="34" class="t" fill="#C7D2FE">1. Shift-Left AI Skill</text>
+    <text x="18" y="66" class="t">Antigravity · Claude · GPT</text>
+    <text x="18" y="94" class="m" fill="#A5B4FC">AI-Code Top 10 Rules</text>
+    <text x="18" y="122" class="t">Fail-closed defaults</text>
+    <text x="18" y="150" class="t">No secrets in prompts</text>
+  </g>
+
+  <line class="pipe" x1="282" y1="165" x2="334" y2="165" stroke="#818CF8" stroke-width="3"/>
+  <polygon points="334,159 346,165 334,171" fill="#818CF8"/>
+
+  <!-- Stage 2 -->
+  <g transform="translate(352, 70)">
+    <rect class="glow" width="235" height="190" rx="14" fill="#1C1317" stroke="#FB7185" stroke-width="1.5"/>
+    <text x="18" y="34" class="t" fill="#FDA4AF">2. Local Hook Gate</text>
+    <text x="18" y="66" class="t">Git pre-commit.sh</text>
+    <text x="18" y="94" class="m" fill="#FDA4AF">Claude settings.json deny</text>
+    <text x="18" y="122" class="t">Blocks .env / *.pem reads</text>
+    <text x="18" y="150" class="t">Blocks curl | sh pipes</text>
+  </g>
+
+  <line class="pipe" x1="594" y1="165" x2="646" y2="165" stroke="#FB7185" stroke-width="3"/>
+  <polygon points="646,159 658,165 646,171" fill="#FB7185"/>
+
+  <!-- Stage 3 -->
+  <g transform="translate(664, 70)">
+    <rect class="glow" width="245" height="190" rx="14" fill="#1D180F" stroke="#F59E0B" stroke-width="1.5"/>
+    <text x="18" y="34" class="t" fill="#FCD34D">3. 27-Rule Scanner CLI</text>
+    <text x="18" y="66" class="t">Zero-dependency Python</text>
+    <text x="18" y="94" class="m" fill="#FCD34D">SQLi / CMDi / JWT / SSRF</text>
+    <text x="18" y="122" class="t">Anti-slopsquatting audit</text>
+    <text x="18" y="150" class="t">LLM prompt-injection check</text>
+  </g>
+
+  <line class="pipe" x1="916" y1="165" x2="964" y2="165" stroke="#34D399" stroke-width="3"/>
+  <polygon points="964,159 976,165 964,171" fill="#34D399"/>
+
+  <!-- Stage 4 -->
+  <g transform="translate(982, 70)">
+    <rect width="178" height="190" rx="14" fill="#07221D" stroke="#34D399" stroke-width="1.8"/>
+    <text x="18" y="34" class="t" fill="#6EE7B7">4. Verified Merge</text>
+    <text x="18" y="80" font-family="ui-monospace, monospace" font-weight="800" font-size="24" fill="#34D399">SARIF 2.1</text>
+    <text x="18" y="106" class="t">GitHub Security Tab</text>
+    <text x="18" y="142" class="m">0 Critical / High</text>
+    <text x="18" y="166" class="t">Ship with confidence</text>
+  </g>
+</svg>

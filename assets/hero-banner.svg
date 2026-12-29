@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" width="1200" height="360" role="img" aria-label="AI-Code-Security-Skills — Secure AI-Generated Code Across Antigravity, Claude, and ChatGPT">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#060813"/>
+      <stop offset="55%" stop-color="#110E22"/>
+      <stop offset="100%" stop-color="#081421"/>
+    </linearGradient>
+    <linearGradient id="secAccent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FB7185"/>
+      <stop offset="50%" stop-color="#F59E0B"/>
+      <stop offset="100%" stop-color="#34D399"/>
+    </linearGradient>
+    <radialGradient id="redGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FB7185" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#FB7185" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="greenGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#34D399" stop-opacity="0.26"/>
+      <stop offset="100%" stop-color="#34D399" stop-opacity="0"/>
+    </radialGradient>
+    <style>
+      .title { font: 800 44px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #F8FAFC; letter-spacing: -0.6px; }
+      .sub { font: 500 17px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #94A3B8; }
+      .mono { font: 700 13px ui-monospace, SFMono-Regular, Menlo, monospace; fill: #E2E8F0; }
+      .kpi { font: 800 26px ui-monospace, SFMono-Regular, Menlo, monospace; fill: #34D399; }
+      .lbl { font: 600 11px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; fill: #94A3B8; text-transform: uppercase; letter-spacing: 0.8px; }
+      .scan { animation: scanY 3.6s ease-in-out infinite alternate; }
+      .pulse { animation: pulse 2s ease-in-out infinite; }
+      .dash { stroke-dasharray: 8 6; animation: flow 1.5s linear infinite; }
+      .row1 { animation: blinkRow 4.5s ease-in-out infinite; }
+      .row2 { animation: blinkRow 4.5s ease-in-out 1.5s infinite; }
+      .row3 { animation: blinkRow 4.5s ease-in-out 3s infinite; }
+      @keyframes scanY { 0% { transform: translateY(0px); } 100% { transform: translateY(156px); } }
+      @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.35; } }
+      @keyframes flow { to { stroke-dashoffset: -28; } }
+      @keyframes blinkRow { 0%, 100% { opacity: 0.72; } 35% { opacity: 1; } }
+    </style>
+  </defs>
+
+  <rect width="1200" height="360" rx="20" fill="url(#bg)"/>
+  <g stroke="#1E293B" stroke-width="1" opacity="0.4">
+    <path d="M0 60 H1200 M0 120 H1200 M0 180 H1200 M0 240 H1200 M0 300 H1200"/>
+    <path d="M120 0 V360 M240 0 V360 M360 0 V360 M480 0 V360 M600 0 V360 M720 0 V360 M840 0 V360 M960 0 V360 M1080 0 V360"/>
+  </g>
+  <circle cx="190" cy="80" r="190" fill="url(#redGlow)"/>
+  <circle cx="1010" cy="270" r="210" fill="url(#greenGlow)"/>
+  <rect x="0" y="0" width="1200" height="4" rx="2" fill="url(#secAccent)"/>
+
+  <!-- Left Content -->
+  <g transform="translate(54, 52)">
+    <rect x="0" y="0" width="356" height="32" rx="16" fill="#1F1222" stroke="#FB7185" stroke-opacity="0.55"/>
+    <circle class="pulse" cx="18" cy="16" r="5" fill="#34D399"/>
+    <text x="34" y="21" class="mono" fill="#FDA4AF">AI APPSEC · ZERO-TRUST FOR AI CODE</text>
+
+    <text x="0" y="94" class="title">AI-Code-Security-Skills</text>
+    <text x="0" y="130" class="sub">Catch injection, slopsquatted packages, leaked secrets &amp; auth flaws before AI code ships.</text>
+
+    <g transform="translate(0, 158)">
+      <rect x="0" y="0" width="184" height="34" rx="8" fill="#111C33" stroke="#38BDF8" stroke-opacity="0.5"/>
+      <text x="16" y="22" class="mono" fill="#38BDF8">✦ Antigravity / Gemini</text>
+
+      <rect x="198" y="0" width="160" height="34" rx="8" fill="#111C33" stroke="#818CF8" stroke-opacity="0.5"/>
+      <text x="214" y="22" class="mono" fill="#A5B4FC">◆ Claude / Code</text>
+
+      <rect x="372" y="0" width="174" height="34" rx="8" fill="#111C33" stroke="#34D399" stroke-opacity="0.5"/>
+      <text x="388" y="22" class="mono" fill="#6EE7B7">● ChatGPT / Codex</text>
+    </g>
+
+    <g transform="translate(0, 224)">
+      <text x="0" y="22" class="kpi">27 Rules</text>
+      <text x="0" y="42" class="lbl">Code + Slopsquatting</text>
+
+      <text x="176" y="22" class="kpi" fill="#FBBF24">SARIF 2.1</text>
+      <text x="176" y="42" class="lbl">GitHub Code Scanning</text>
+
+      <text x="364" y="22" class="kpi" fill="#38BDF8">~982 tok</text>
+      <text x="364" y="42" class="lbl">FinOps-Lean Skill</text>
+    </g>
+  </g>
+
+  <!-- Right Live Security Scanner Panel -->
+  <g transform="translate(768, 52)">
+    <rect x="0" y="0" width="380" height="256" rx="16" fill="#0B1020" stroke="#334155" stroke-width="1.5"/>
+    <circle cx="22" cy="22" r="5" fill="#FB7185"/>
+    <circle cx="38" cy="22" r="5" fill="#FBBF24"/>
+    <circle cx="54" cy="22" r="5" fill="#34D399"/>
+    <text x="74" y="26" class="mono" fill="#94A3B8">LIVE AI-CODE GUARD</text>
+    <line class="dash" x1="20" y1="44" x2="360" y2="44" stroke="url(#secAccent)" stroke-width="2"/>
+
+    <!-- Animated horizontal scanner beam -->
+    <rect class="scan" x="16" y="54" width="348" height="22" rx="6" fill="#34D399" opacity="0.12"/>
+
+    <g class="row1" transform="translate(20, 62)">
+      <rect width="340" height="36" rx="8" fill="#1F101A" stroke="#FB7185" stroke-opacity="0.5"/>
+      <text x="12" y="23" class="mono" fill="#FDA4AF">[CRITICAL] SEC002 · Leaked sk- key blocked</text>
+    </g>
+    <g class="row2" transform="translate(20, 108)">
+      <rect width="340" height="36" rx="8" fill="#1E1810" stroke="#F59E0B" stroke-opacity="0.5"/>
+      <text x="12" y="23" class="mono" fill="#FCD34D">[HIGH] DEP002 · Typosquat 'reqeusts' caught</text>
+    </g>
+    <g class="row3" transform="translate(20, 154)">
+      <rect width="340" height="36" rx="8" fill="#1E1810" stroke="#F59E0B" stroke-opacity="0.5"/>
+      <text x="12" y="23" class="mono" fill="#FCD34D">[HIGH] SEC009 · f-string SQLi neutralized</text>
+    </g>
+
+    <rect x="20" y="204" width="340" height="34" rx="8" fill="#062822" stroke="#34D399" stroke-opacity="0.6"/>
+    <circle class="pulse" cx="36" cy="221" r="4" fill="#34D399"/>
+    <text x="48" y="226" class="mono" fill="#6EE7B7">PRE-COMMIT &amp; CI GATE · ZERO TRUST READY</text>
+  </g>
+</svg>

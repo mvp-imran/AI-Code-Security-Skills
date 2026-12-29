@@ -1,0 +1,25 @@
+name: AI Code Security CI
+
+on:
+  push:
+    branches: ["main"]
+  pull_request:
+
+jobs:
+  test-and-scan:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run scanner unit tests
+        run: python3 -m unittest discover -s test -v
+      - name: Self-scan skills directory (fail on HIGH/CRITICAL)
+        run: python3 skills/ai-code-security/scripts/sec_scan.py skills --fail-on high
+      - name: Export SARIF 2.1.0 artifact
+        run: python3 skills/ai-code-security/scripts/sec_scan.py skills --sarif > ai-security.sarif
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ai-security-sarif
+          path: ai-security.sarif
